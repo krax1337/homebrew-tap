@@ -3,17 +3,17 @@
 class Brownnoise < Formula
   desc "Endless, gapless white, pink and brown noise for the terminal"
   homepage "https://github.com/krax1337/brownnoise"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.0/brownnoise-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "057f90b9e5ee689a3d2eae3c048e9dceb6ca61e8c58f06c235c379c9d5d39062"
+      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.1/brownnoise-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "1cbeaea270484aa717928b1316df0525e2a0cdc4a94e372bd2d9cbedc1d9bf82"
     end
     on_intel do
-      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.0/brownnoise-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d305621d43a26584a61a7ea50cb1839b726a00d1b52702de89859edfe4eca52a"
+      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.1/brownnoise-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5e01be35c07a93bce4d9750fc77c94e02e5e80b5ebc8601226374abc9b983721"
     end
   end
 
@@ -21,12 +21,12 @@ class Brownnoise < Formula
     depends_on "alsa-lib"
 
     on_arm do
-      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.0/brownnoise-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e2afbd76b8b853fccbd5e7a1460273c99ee2cbe6d4e334af58864a9f281b8bd0"
+      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.1/brownnoise-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8616b1d4c36af1431c1f428a0554c6e3c561944930038927986b955ab2a8a3ff"
     end
     on_intel do
-      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.0/brownnoise-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fab6053417153a2174abf815cd4560b007572f0e7081f44150849a029b057f5a"
+      url "https://github.com/krax1337/brownnoise/releases/download/v0.1.1/brownnoise-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4d02ab20a3d127b077b03569a52500aa6d90d35bcbfdd237c4edcaa624a1dd3b"
     end
   end
 
